@@ -1,5 +1,4 @@
 <h1 align="center"> Progetto Sistema Solare </h1>
-<img src="https://i.postimg.cc/0yn6wB86/image.png" style="width:max-content"></img>
 <h2 align="center"> 🌌 Introduzione al progetto di simulazione del sistema solare 🌌 </h2>
 
 <p align="center">Sono entusiasta di presentarvi il <b>💡 PROGETTO 💡</b> che ho sviluppato con grande impegno e passione. Ho creato una <b>🌍 SIMULAZIONE ACCURATA 🌍</b> del <b>☀️ SISTEMA SOLARE 🪐</b> utilizzando il software <b>🎮 UNITY 🎮</b>, partendo da <b>ZERO</b>. Questa simulazione comprende <b>📊 DATI PRECISI 📊</b> sulle proprietà dei <b>🪐 PIANETI 🪐</b>, del <b>☀️ SOLE ☀️</b> e della <b>🌓 LUNA 🌓</b>, offrendo agli utenti un' <b>ESPERIENZA REALISTICA E COINVOLGENTE</b>, e permettendo ad essi di <b>MUOVERSI LIBERAMENTE</b> per il sistema solare.</p>
